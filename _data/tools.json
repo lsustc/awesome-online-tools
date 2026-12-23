@@ -1775,6 +1775,14 @@
     "featured": false
   },
   {
+    "name": "TrimGuard KDP",
+    "url": "https://trimguard.deepfundai.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Local browser PDF preflight and lossless Form XObject bleed fixer for paperback interiors, with free full-book inspection and 5-page repaired export.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
